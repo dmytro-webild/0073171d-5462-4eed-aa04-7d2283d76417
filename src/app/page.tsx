@@ -72,7 +72,7 @@ export default function LandingPage() {
         {
           text: "Book Your Stay",          href: "#contact"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/patio-vacation-house-outdoor-beach_1203-5083.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/patio-vacation-house-outdoor-beach_1203-5083.jpg?_wi=1"
       imageAlt="luxury resort beach view"
       avatars={[
         {
@@ -258,7 +258,7 @@ export default function LandingPage() {
   <div id="footer" data-section="footer">
       <FooterMedia
         logoText="Burera Beach Resort"
-        imageSrc="http://img.b2bpic.net/free-photo/patio-vacation-house-outdoor-beach_1203-5083.jpg"
+        imageSrc="http://img.b2bpic.net/free-photo/patio-vacation-house-outdoor-beach_1203-5083.jpg?_wi=2"
         columns={[
           {
             title: "Resort",            items: [
